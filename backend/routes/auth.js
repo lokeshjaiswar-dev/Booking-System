@@ -37,8 +37,8 @@ router.post('/register', async (req, res) => {
       email,
       password,
       mobileNumber,
-      verificationToken
-    //   isVerified: true // Add this line to auto-verify
+      verificationToken,
+      isVerified: true // Add this line to auto-verify
     });
 
     // Send verification email (but don't fail registration if email fails)
